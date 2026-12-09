@@ -97,6 +97,10 @@ Use $storybook-generator to turn my story idea into a 12-page picture-book MVP.
 
 这个 skill 会默认先输出故事骨架、角色/风格圣经、逐页计划和提示词。需要出图时，再进入逐页图片生成和排版 QA。
 
+同时需要小红书和 PPT 时，可以说「同一份绘本请分别生成小红书 3:4 竖版和 PPT 4:3 横版，封面和内页都出两版」。默认像素和交付目录见[双版出图](references/prompt-workflow.md#双版出图)。
+
+也可以指定 [yang0 的 handraw-style](https://github.com/yang0/handraw-style)，例如「用 handraw-style 的 `FB-029` 儿童蜡笔画风做一本小兔子找朋友的绘本」。[查看绘本预设和编号规则](references/handraw-style.md)。
+
 ## Design Philosophy
 
 The core idea is simple: picture books are systems.
