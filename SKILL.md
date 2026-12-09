@@ -15,7 +15,7 @@ description: 生成儿童绘本、图画书、连续故事插画和绘本项目�
 - `references/character-continuity.md`：角色一致性、场景一致性、跨页视觉锚点。生成多页前读取。
 - `references/visual-styles.md`：可选绘本画风、手绘风/小黑风迁移原则、禁止项。选风格或写提示词前读取。
 - `references/prompt-workflow.md`：逐页提示词模板、批量出图流程、保存命名规则。用户要生成图片时读取。
-- `references/layout-and-pinyin.md`：后期排版、封面标题、徽章、拼音-中文-英文三语正文、文字防重叠规则。用户要求成品页、封面优化、文字上图、加拼音或加英文时读取。
+- `references/layout-and-pinyin.md`：封面标题与署名、徽章、三语正文和文字防重叠规则。用户要求成品页、封面优化、封面署名、文字上图、加拼音或加英文时读取。
 - `references/reference-corpus-lessons.md`：从绘本参考语料提炼出的故事节奏、构图、文字区和页面类型经验。用户要求参考绘本、提升绘本质量或优化 skill 时读取。
 - `references/story-text-structure-lessons.md`：绘本参考语料的逐页文案结构、句式功能、翻页钩子和重复升级模式。用户要求逐页文案结构学习、文案改写或结构拆页时读取。
 - `references/commercial-publishing-workflow.md`：选题验证、KDP 书稿链路、封面/描述/系列扩展、低成本 MVP 上架思路。用户要求把绘本做成可上架商品、Amazon KDP、书籍商业化或先测概念时读取。
